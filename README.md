@@ -1,5 +1,8 @@
 # BooksCreateWithAi
 
+![Views](https://hits.sh/github.com/RasimAghayev/BooksCreateWithAi.svg?label=views&color=0e75b6)
+
+
 Personal Go programming book reading collection — chapter-level notes organized by difficulty level (L1–L5), plus tooling for tracking reading progress and managing Telegram book channels.
 
 ## What this repo is
