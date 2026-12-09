@@ -25,3 +25,14 @@ extract_pdf.py
 copy_source_pages.ps1
 create_chapters.py
 telegram_upload_tmp_check.txt
+
+# Repo standards: secrets and IDE artifacts (CLAUDE.md)
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.idea/
+.vscode/
+
