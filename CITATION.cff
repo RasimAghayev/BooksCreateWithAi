@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BooksCreateWithAi"
+abstract: "Personal Go programming book reading collection: chapter-level notes organized by difficulty level (L1-L5), plus tooling for tracking reading progress and managing Telegram book channels."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/BooksCreateWithAi"
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
